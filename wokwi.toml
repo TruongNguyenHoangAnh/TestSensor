@@ -1,0 +1,9 @@
+[wokwi]
+version = 1
+# PlatformIO output (adjust env name if you use a different env in platformio.ini)
+firmware = ".pio/build/nodemcu-32s/firmware.bin"
+elf = ".pio/build/nodemcu-32s/firmware.elf"
+
+# Optional: enable an RFC2217 TCP server so you can connect to the simulated serial
+# from external tools (Serial Monitor extension, PuTTY, Python, etc.)
+rfc2217ServerPort = 4000
